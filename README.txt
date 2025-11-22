@@ -17,7 +17,17 @@ COMMAND TO CREATE A TAG
 GIT TAG v1.o
 THIS IS MAY LOOKL LIKE 
 (HEAD -> master, tag: v1.o) this is first commit
-
-
+-----------------------------------------------------
+TO CREATE OTHER VERSION OF TAG 
+GIT TAG V1.1 THEN THE SECOND COMMIT FIRST ADDR
+----------------------------------------------------------
+TO DETE A TAG
+GIT TAG -D TAG_VERSION EXMAPLE:V1.O
+--------------------------------------------------------------
+TO UNSET THE NAME AND EMAIL ADDR THAT IS CONNECTED TO THE GITHUB
+GIT CONFIG --GLOBAL --UNSET
+-----------------------------------------------------
+TO CREATE A TAG LINE 
+GIT TAG V1.O
 
 
